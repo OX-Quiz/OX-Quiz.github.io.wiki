@@ -7,7 +7,7 @@ Example:
 - Question: **1** **b**yte **e**quals **8** **b**its.
 - Condensed: 1be8b
 
-We are indexing the first 7 words and its prefixes by now, which means that you don't have to type in all 7 characters, the answer is shown for less, but all other matching answers are also shown.
+We are indexing the first 7 words and its prefixes by now, which means that you don't have to type in all 7 characters, the answer is shown for less, but up to 4 other matching answers are also shown.
 
 Example:
 - You have Questions with the constensed verstion of "ciatoct" and "citatte"
