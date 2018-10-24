@@ -1,6 +1,3 @@
-Condensed Question
-==================
-
 To ensure a fast way to access the searched answer we use a system we call 'Condensed Question'.
 This is, removing all non-letter characters from the question (only A-Z), every first letter of a word in lowercase.
 
